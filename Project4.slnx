@@ -1,3 +1,257 @@
-<Solution>
-  <Project Path="Project4/Project4.csproj" />
-</Solution>
+//Task 1
+
+
+//int n = int.Parse(Console.ReadLine());
+
+//if (n % 2 == 0)
+//    Console.WriteLine("Cutdur");
+//else
+//    Console.WriteLine("Tekdir");
+
+
+
+//Task 2
+
+//int a = int.Parse(Console.ReadLine());
+//int b = int.Parse(Console.ReadLine());
+
+//if (a > b)
+//    Console.WriteLine(a);
+//else if  (b > a) 
+//    Console.WriteLine(b);
+//else
+//    Console.WriteLine("Ededler beraberdir");
+
+
+//Task 3
+
+
+//int n = int.Parse(Console.ReadLine());
+
+//if (n > 0)
+//    Console.WriteLine("Musbetdir");
+//else if (n < 0)
+//    Console.WriteLine("Menfidir");
+//else
+//    Console.WriteLine("Eded sifirdir");
+
+
+
+//Task 4
+
+//int n = int.Parse(Console.ReadLine());
+
+//for (int i = 1; i <= n; i++)
+//    Console.WriteLine(i);
+
+//Task 5
+
+//int n = int.Parse(Console.ReadLine());
+//int cem = 0;
+
+//for (int i = 1; i <= n; i++)
+//    cem += i;
+//Console.WriteLine(cem);
+
+
+//Task 6
+
+//int a = int.Parse(Console.ReadLine());
+
+//for (int i = 1; i <= 10; i++)
+//{
+//    Console.WriteLine($"{a}*{i}={ a* i}");
+//}
+
+//Task 7 
+
+//int n = int.Parse(Console.ReadLine());
+//int say = 0;
+//while (n > 0)
+//{
+
+//    n = n / 10;
+//    say++;
+//}
+//Console.WriteLine(say);
+
+
+//Task 8
+
+
+//int n = int.Parse(Console.ReadLine());
+//int ters = 0;
+
+//while (n > 0)
+//{
+//    int d = n % 10;
+//    ters = ters*10 + d;
+//    n = n / 10;
+
+//}
+//Console.WriteLine(ters);
+
+
+//Task 9
+
+//int n = int.Parse(Console.ReadLine());
+//int f = 1;
+//for (int i = 1; i <= n ; i++)
+//{
+//    f = f * i;
+
+//}
+//Console.WriteLine(f);
+
+
+//Task 10
+
+//int n = int.Parse(Console.ReadLine());
+//int cut = 0;
+//int tek = 0;
+//for  (int i = 1; i <= n; i++)
+//{
+//    if (i % 2 == 0)
+//        cut = cut + i;
+
+//    else
+//        tek = tek + i;
+//}
+//Console.WriteLine(cut);
+//Console.WriteLine(tek);
+
+
+//Task 11
+
+//int a = int.Parse(Console.ReadLine());
+//int b = a;
+//int c = 0;
+
+//while (a>0)
+//{
+//    int d = a % 10;
+//    c = c * 10 + d;
+//    a = a / 10;
+
+//}
+
+//if (c == b)
+//    Console.WriteLine("Polindromdur");
+//else
+//    Console.WriteLine("Polindrom deyil");
+
+
+//Task 12
+
+//Console.Write("Sozu daxil edin:");
+//string soz = Console.ReadLine();
+//string saitler = "aıoueəiöü";
+//int sait = 0;
+//int samit = 0;
+
+//for (int i = 0; i < soz.Length; i++)
+//{
+//    char herf = soz[i];
+//    if (char.IsLetter(herf))
+//    {
+//        if (saitler.Contains(herf))
+//            sait++;
+//        else
+//            samit++;
+//    }
+//}
+//Console.WriteLine($"Saitlerin sayi: {sait}");
+//Console.WriteLine($"Samitlerin sayi: {samit}");
+
+
+
+
+//Task 13
+
+//int n = int.Parse(Console.ReadLine());
+//for (int i = 1; i < n; i++)
+//{
+//    if (i % 15 == 0)
+//        Console.WriteLine(i);
+//}
+
+//Task 14
+
+//int n = int.Parse(Console.ReadLine());
+//string s = n.ToString();
+//char ilk = s[0];
+//char son = s[s.Length - 1];
+//string a = son + s.Substring(1, s.Length - 2) + ilk;
+//int b = int.Parse(a);
+//Console.WriteLine(b);
+
+
+//Task 15
+
+//string password = Console.ReadLine();
+
+//while (true)
+//{
+//    Console.Write("Enter your password:");
+//    string guess = Console.ReadLine();
+
+//    if (password != guess)
+//        Console.WriteLine("Yanlis parol");
+//    else
+//    {
+//        Console.WriteLine("Giris icaze verildi");
+//        break;
+//    }
+//}
+
+
+//Task 16
+
+//int number = new Random().Next(1, 20);
+
+//while (true)
+//{
+//    Console.Write("Enter a your guess:");
+//    int guess = int.Parse(Console.ReadLine());
+
+//    if (guess > number)
+//        Console.WriteLine("Boyukur");
+//    else if (guess < number)
+//        Console.WriteLine("Kicikdir");
+//    else
+//    {
+//        Console.WriteLine("Tapdin");
+//        break;
+//    }
+//}
+
+
+//Task 17
+
+//int n = int.Parse(Console.ReadLine());
+//bool a = true;
+
+//for  (int i = 2;  i < n; i++)
+//{
+//    if (n % i == 0)
+//    {
+//        Console.WriteLine("Murekkebdir");
+//        a = false;
+//        break;
+//    }
+//}
+//if (a)
+//    Console.WriteLine("Sadedir");
+
+//Task 18
+
+//int n = int.Parse(Console.ReadLine());
+//for (int i = 1; i <= n; i++)
+//{
+//    for (int j = 0; j < i; j++)
+//    {
+//        Console.Write("*");
+//    }
+//    Console.WriteLine();
+//}
+
